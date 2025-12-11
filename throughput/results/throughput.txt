@@ -1,0 +1,56 @@
+goos: linux
+goarch: amd64
+pkg: github.com/maypok86/otter/v2/benchmarks/throughput
+cpu: Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz
+BenchmarkCache/zipf_std-mutex_reads=100%,writes=0%         	19036189	        69.05 ns/op	  14481454 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-rw-mutex_reads=100%,writes=0%      	20893567	        55.54 ns/op	  18006253 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_otter_reads=100%,writes=0%             	10496995	       114.2 ns/op	   8757210 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_ristretto_reads=100%,writes=0%         	11667578	       103.6 ns/op	   9651042 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_golang-lru_reads=100%,writes=0%        	13974756	        91.97 ns/op	  10872808 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_theine_reads=100%,writes=0%            	 8527416	       128.0 ns/op	   7811787 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_sturdyc_reads=100%,writes=0%           	 7239427	       163.2 ns/op	   6127187 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_ccache_reads=100%,writes=0%            	 4019590	       288.8 ns/op	   3462171 ops/s	      68 B/op	       2 allocs/op
+BenchmarkCache/zipf_gcache_reads=100%,writes=0%            	 6736100	       195.1 ns/op	   5125255 ops/s	      16 B/op	       1 allocs/op
+BenchmarkCache/zipf_ttlcache_reads=100%,writes=0%          	 4835954	       253.0 ns/op	   3952498 ops/s	      48 B/op	       1 allocs/op
+BenchmarkCache/zipf_std-mutex_reads=75%,writes=25%         	20130178	        68.54 ns/op	  14589002 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-rw-mutex_reads=75%,writes=25%      	21767097	        60.63 ns/op	  16494224 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_otter_reads=75%,writes=25%             	 9989601	       117.6 ns/op	   8502781 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_ristretto_reads=75%,writes=25%         	 9899084	       110.6 ns/op	   9043051 ops/s	       2 B/op	       0 allocs/op
+BenchmarkCache/zipf_golang-lru_reads=75%,writes=25%        	13079888	        89.31 ns/op	  11197414 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_theine_reads=75%,writes=25%            	 9314005	       133.1 ns/op	   7511817 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_sturdyc_reads=75%,writes=25%           	 6470732	       175.0 ns/op	   5715475 ops/s	       2 B/op	       0 allocs/op
+BenchmarkCache/zipf_ccache_reads=75%,writes=25%            	 4297746	       297.6 ns/op	   3360534 ops/s	      68 B/op	       2 allocs/op
+BenchmarkCache/zipf_gcache_reads=75%,writes=25%            	 6185384	       217.1 ns/op	   4605241 ops/s	      19 B/op	       1 allocs/op
+BenchmarkCache/zipf_ttlcache_reads=75%,writes=25%          	 6395786	       225.8 ns/op	   4428685 ops/s	      30 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-mutex_reads=50%,writes=50%         	18455824	        70.56 ns/op	  14172527 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-rw-mutex_reads=50%,writes=50%      	20608345	        70.23 ns/op	  14239570 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_otter_reads=50%,writes=50%             	10421995	       115.3 ns/op	   8676375 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_ristretto_reads=50%,writes=50%         	11089888	       111.1 ns/op	   9001851 ops/s	       3 B/op	       0 allocs/op
+BenchmarkCache/zipf_golang-lru_reads=50%,writes=50%        	13089139	        93.25 ns/op	  10723350 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_theine_reads=50%,writes=50%            	 8670987	       140.4 ns/op	   7122792 ops/s	       1 B/op	       0 allocs/op
+BenchmarkCache/zipf_sturdyc_reads=50%,writes=50%           	 6684856	       176.6 ns/op	   5662391 ops/s	       2 B/op	       0 allocs/op
+BenchmarkCache/zipf_ccache_reads=50%,writes=50%            	 4007184	       304.9 ns/op	   3280193 ops/s	      69 B/op	       2 allocs/op
+BenchmarkCache/zipf_gcache_reads=50%,writes=50%            	 6316575	       220.9 ns/op	   4527595 ops/s	      24 B/op	       1 allocs/op
+BenchmarkCache/zipf_ttlcache_reads=50%,writes=50%          	 5882446	       195.9 ns/op	   5104094 ops/s	      16 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-mutex_reads=25%,writes=75%         	14071311	        77.29 ns/op	  12938086 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-rw-mutex_reads=25%,writes=75%      	13351720	        91.12 ns/op	  10974439 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_otter_reads=25%,writes=75%             	 9678727	       119.1 ns/op	   8393160 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_ristretto_reads=25%,writes=75%         	 8646956	       120.0 ns/op	   8336477 ops/s	       5 B/op	       0 allocs/op
+BenchmarkCache/zipf_golang-lru_reads=25%,writes=75%        	13072566	        98.48 ns/op	  10154498 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_theine_reads=25%,writes=75%            	 9217965	       130.9 ns/op	   7639515 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_sturdyc_reads=25%,writes=75%           	 6694893	       173.8 ns/op	   5753507 ops/s	       3 B/op	       0 allocs/op
+BenchmarkCache/zipf_ccache_reads=25%,writes=75%            	 3889524	       299.9 ns/op	   3334520 ops/s	      71 B/op	       2 allocs/op
+BenchmarkCache/zipf_gcache_reads=25%,writes=75%            	 6020272	       201.3 ns/op	   4966890 ops/s	      27 B/op	       1 allocs/op
+BenchmarkCache/zipf_ttlcache_reads=25%,writes=75%          	 6551856	       181.3 ns/op	   5515623 ops/s	       4 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-mutex_reads=0%,writes=100%         	15734199	        76.00 ns/op	  13157885 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_std-rw-mutex_reads=0%,writes=100%      	13032075	        89.98 ns/op	  11113146 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_otter_reads=0%,writes=100%             	 2340457	       507.9 ns/op	   1968984 ops/s	      64 B/op	       1 allocs/op
+BenchmarkCache/zipf_ristretto_reads=0%,writes=100%         	 5100634	       312.3 ns/op	   3201992 ops/s	      80 B/op	       1 allocs/op
+BenchmarkCache/zipf_golang-lru_reads=0%,writes=100%        	12331804	       104.2 ns/op	   9593178 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_theine_reads=0%,writes=100%            	 6211126	       195.0 ns/op	   5128434 ops/s	       0 B/op	       0 allocs/op
+BenchmarkCache/zipf_sturdyc_reads=0%,writes=100%           	 4547932	       297.8 ns/op	   3357917 ops/s	     128 B/op	       1 allocs/op
+BenchmarkCache/zipf_ccache_reads=0%,writes=100%            	 1264770	       912.5 ns/op	   1095860 ops/s	     187 B/op	       4 allocs/op
+BenchmarkCache/zipf_gcache_reads=0%,writes=100%            	 6206881	       212.1 ns/op	   4715608 ops/s	      32 B/op	       2 allocs/op
+BenchmarkCache/zipf_ttlcache_reads=0%,writes=100%          	 6769610	       180.5 ns/op	   5538923 ops/s	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/maypok86/otter/v2/benchmarks/throughput	95.393s
